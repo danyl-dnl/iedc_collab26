@@ -1,0 +1,200 @@
+/* ============================================
+   InviteModal — Desktop (Web) View
+   Exact match to the uploaded Figma design
+   ============================================ */
+
+/* Full-frame white background */
+.page {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+/* ---- Decorative corner polygons ---- */
+
+/* Top-left group: two overlapping triangles clipped by the frame edge */
+.polyTL1 {
+  position: absolute;
+  width: 229.8px;
+  height: 205.36px;
+  left: -64px;
+  top: -23px;
+  background: rgba(148, 2, 2, 0.3);
+  opacity: 0.5;
+  transform: rotate(90deg);
+  clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+  pointer-events: none;
+}
+
+.polyTL2 {
+  position: absolute;
+  width: 159.06px;
+  height: 148.67px;
+  left: 34px;
+  top: -86px;
+  background: rgba(148, 2, 2, 0.2);
+  opacity: 0.5;
+  transform: rotate(-71.36deg);
+  clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+  pointer-events: none;
+}
+
+/* Bottom-right group: two overlapping triangles clipped by the frame edge */
+.polyBR1 {
+  position: absolute;
+  width: 370.91px;
+  height: 305.51px;
+  right: -100px;
+  bottom: -100px;
+  background: rgba(148, 2, 2, 0.2);
+  opacity: 0.5;
+  transform: rotate(1.49deg);
+  clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+  pointer-events: none;
+}
+
+.polyBR2 {
+  position: absolute;
+  width: 513.77px;
+  height: 423.17px;
+  right: -160px;
+  bottom: -160px;
+  background: rgba(158, 0, 0, 0.2);
+  opacity: 0.5;
+  transform: rotate(1.49deg);
+  clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+  pointer-events: none;
+}
+
+/* ---- Close button ---- */
+.closeBtn {
+  position: absolute;
+  top: 28px;
+  right: 40px;
+  width: 40px;
+  height: 40px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  color: #9e0000;
+}
+
+/* ---- Title ---- */
+.title {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 68px;
+  white-space: nowrap;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 700;
+  font-size: 45px;
+  line-height: 61px;
+  color: #9e0000;
+  z-index: 1;
+}
+
+/* ---- Form content area ---- */
+.content {
+  position: absolute;
+  left: 104px;
+  right: 104px;
+  top: 183px;
+}
+
+/* ---- Project Name field ---- */
+.fieldWrap {
+  position: relative;
+  margin-bottom: 38px;
+}
+
+.fieldLabel {
+  position: absolute;
+  top: -21px;
+  left: 20px;
+  padding: 0 10px;
+  background: #ffffff;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 700;
+  font-size: 31px;
+  line-height: 42px;
+  color: #9e0000;
+  z-index: 2;
+}
+
+.textInput {
+  box-sizing: border-box;
+  width: 100%;
+  height: 76px;
+  padding: 0 38px;
+  background: #ffffff;
+  border: 1px solid #9e0000;
+  border-radius: 10px;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 300;
+  font-size: 25px;
+  line-height: 34px;
+  color: rgba(158, 0, 0, 0.7);
+  outline: none;
+}
+
+.textInput::placeholder {
+  color: rgba(158, 0, 0, 0.5);
+}
+
+/* ---- Invite Message field ---- */
+.textareaInput {
+  box-sizing: border-box;
+  width: 100%;
+  height: 177px;
+  padding: 20px 38px;
+  background: #ffffff;
+  border: 1px solid #9e0000;
+  border-radius: 10px;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 300;
+  font-size: 25px;
+  line-height: 34px;
+  color: rgba(158, 0, 0, 0.7);
+  outline: none;
+  resize: none;
+}
+
+.textareaInput::placeholder {
+  color: rgba(158, 0, 0, 0.5);
+}
+
+/* ---- Send button ---- */
+.sendBtn {
+  position: absolute;
+  right: 104px;
+  bottom: 60px;
+  width: 177px;
+  height: 54px;
+  background: #9e0000;
+  border: 2px solid #9e0000;
+  box-shadow: inset 0px 4px 4px #ee9292;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  z-index: 5;
+}
+
+.sendLabel {
+  font-family: 'Nunito', sans-serif;
+  font-weight: 700;
+  font-size: 23px;
+  line-height: 31px;
+  color: #ffffff;
+}
