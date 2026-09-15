@@ -1,36 +1,54 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# IEDC Collab'26
+
+A collaborative networking and project management platform built for the Innovation and Entrepreneurship Development Centre (IEDC).
+
+## Overview
+
+IEDC Collab'26 is a Next.js web application designed to connect students, facilitate project collaborations, and manage team join requests. It serves as a central hub for innovators to find teammates, showcase their skills, and build projects together within the campus ecosystem.
+
+## Features
+
+- **User Authentication**: Secure login and profile completion workflows.
+- **Project Discovery**: Browse and discover ongoing projects looking for collaborators.
+- **Join Requests**: A streamlined system to send, receive, and manage requests to join project teams.
+- **Interactive UI**: Built with a responsive and modern interface using Tailwind CSS.
+
+## Tech Stack
+
+- **Framework**: Next.js 16 (App Router), React 19
+- **Styling**: Tailwind CSS v4
+- **Language**: TypeScript/JavaScript
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- [Node.js](https://nodejs.org/) (v18+ recommended)
+- npm or yarn
+
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/danyl-dnl/iedc_collab26.git
+   cd iedc_collab26
+   ```
+
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+## Running Locally
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The application will be available at `http://localhost:3000`.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `app/`: Next.js App Router pages including authentication, home feed, and request management.
+- `components/`: Reusable React UI components.
+- `types/`: TypeScript type definitions.
